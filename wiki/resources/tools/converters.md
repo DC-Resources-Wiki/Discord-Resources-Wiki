@@ -52,6 +52,11 @@ The result will be a dynamic timestamp that displays differently for everyone ba
 > **Description:** EzGif is An online tool full with media-related utilities.  <br/>
 **Link:** [EzGif](https://ezgif.com)
 
+### TinyGIF
+
+> **Description:** Free browser-based GIF compressor for Discord chat uploads, emoji (256 KB) and stickers, plus GIF to APNG conversion. Files are processed locally in the browser and never uploaded. No account or watermark. Submitted by the TinyGIF maker.   <br/>
+**Link:** [TinyGIF](https://tinygif.app/discord-gif-compressor)
+
 ### Text Formatting Tools
 
 > **Description:** A website for converting various text formats.   <br/>
