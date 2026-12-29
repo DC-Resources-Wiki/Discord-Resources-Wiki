@@ -8,6 +8,19 @@ description: Discord bot recommendations
 
 ## Moderation
 
+
+### Elite Buddy
+
+
+> **Description:** A rule-based Discord bot offering basic auto-moderation and moderation, XP and levels, a web dashboard, and Roblox account linking. Core features are free to use.   <br/>
+**Link(s):**   <br/>
+[Elite Buddy Website](https://elite-buddy.com/)   <br/>
+[Command Catalog](https://elite-buddy.com/commands)   <br/>
+**Credit:** @1136919284627550269
+
+
+
+
 ### Zeppelin
 
 > **Description:** Zeppelin is a private moderation bot for Discord, designed with large servers and reliability in mind.   <br/>
